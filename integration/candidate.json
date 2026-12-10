@@ -1,0 +1,10 @@
+{
+  "slug": "azscarcity",
+  "name": "AZScarcity",
+  "status": "not_registered",
+  "op": "screen-substitute",
+  "mode": "read_only_preview",
+  "source": "review_required",
+  "worker": null,
+  "suggested_bucket": "plain"
+}

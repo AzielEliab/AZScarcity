@@ -1,0 +1,10 @@
+{
+  "itemId": "part-a",
+  "candidateId": "part-b",
+  "requiredUnit": "mm",
+  "candidateUnit": "mm",
+  "now": 120,
+  "observedAt": 100,
+  "maxAge": 30,
+  "sourceDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+}
