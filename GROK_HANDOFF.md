@@ -5,7 +5,7 @@
 - Screen whether a substitution hint is fresh and dimensionally comparable.
 - Overlap boundary: Corpus owns source catalogs and Trades Runtime owns trade workflows; do not copy sources or place orders.
 - Upstream dependencies to confirm before integration: aziel-corpus, trades-runtime.
-- Starter is based on the visible ChatGPT design discussion and this queue; implementation PDFs were not available. Reconcile every public field, operation, state and acceptance test against the PDFs before freezing v1. Keep source PDFs private until redistribution is approved.
+- See [implementation-rebuilt.pdf](docs/implementation-rebuilt.pdf), rebuilt from the full written directive. It is not the original PDF. Reconcile public fields, states and tests against current upstream interfaces before freezing v1. Keep the specs private unless redistribution is approved.
 - Proposed lowercase slug `azscarcity`; recheck private repos, registries and catalog collisions before publishing. Apache-2.0 starter follows nearby repo convention; review attribution and third-party content before release.
 
 ## What runs now
@@ -26,4 +26,4 @@ Require compatible specification, conditions, region, availability evidence and 
 
 ## Release gates
 
-Obtain the PDFs, complete private collision check, approve contracts and threat/privacy review, pass staging and compatibility tests, then request user approval for each production change. Do not merge, release or deploy on the strength of the starter tests.
+Review the reconstructed specs against upstream contracts, complete private collision check, approve contracts and threat/privacy review, pass staging and compatibility tests, then request user approval for each production change. Do not merge, release or deploy on the strength of the starter tests.
