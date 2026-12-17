@@ -103,15 +103,15 @@ const STATS_KEYS = [
   "note",
 ];
 
-test("wrangler names this worker and keeps the zero KV placeholder", () => {
+test("wrangler names this worker and binds the live DOWNLOADS KV namespace", () => {
   const toml = readFileSync(WRANGLER, "utf8");
   assert.match(toml, /name = "azscarcity-download-tracker"/);
   assert.match(toml, /workers_dev = true/);
   assert.match(toml, /account_id = "ac575a9b822bea2bed97d0ab73aed238"/);
-  assert.match(toml, /id = "00000000000000000000000000000000"/);
+  assert.match(toml, /id = "89cc569b66254fc8af7bf4dffeba7aa5"/);
   const ids = toml.match(/[0-9a-f]{32}/g) || [];
   assert.deepEqual(ids.sort(), [
-    "00000000000000000000000000000000",
+    "89cc569b66254fc8af7bf4dffeba7aa5",
     "ac575a9b822bea2bed97d0ab73aed238",
   ]);
 });
