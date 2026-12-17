@@ -4,12 +4,12 @@ compatibility_date = "2026-12-17"
 workers_dev = true
 account_id = "ac575a9b822bea2bed97d0ab73aed238"
 
-# Placeholder id. Before deploy, create a NEW KV namespace titled AZSCARCITY_DOWNLOADS
-# and replace this id. Do not reuse another product's namespace id.
+# Checked-in AZSCARCITY_DOWNLOADS namespace id below is live.
+# A fork that self-hosts should create its own KV namespace. Do not reuse another product's namespace id.
 # Local `wrangler dev` simulates DOWNLOADS and does not need the live id.
 [[kv_namespaces]]
 binding = "DOWNLOADS"
-id = "00000000000000000000000000000000"
+id = "89cc569b66254fc8af7bf4dffeba7aa5"
 
 [assets]
 directory = "./public"

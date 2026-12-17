@@ -14,7 +14,7 @@ The Worker UI stamps the everblooming sigil (rose-star brand mark) as a visual m
 
 ## Count
 
-KV binding `DOWNLOADS`. Create a new namespace titled `AZSCARCITY_DOWNLOADS` and replace the placeholder id in `wrangler.toml` before deploy. The checked-in id is the all-zero placeholder `00000000000000000000000000000000`. Do not reuse another product's namespace.
+KV binding `DOWNLOADS`. The checked-in id is the live `AZSCARCITY_DOWNLOADS` namespace `89cc569b66254fc8af7bf4dffeba7aa5`. A fork that self-hosts should create its own KV namespace. Do not reuse another product's namespace.
 
 Key layout: `azscarcity|owner|repo|branch|fork`.
 
@@ -44,7 +44,7 @@ Author: Aziel Eliab. Apache-2.0. Forks always allowed.
 
 ## Before deploy
 
-1. Create a new KV namespace titled `AZSCARCITY_DOWNLOADS`. Replace the all-zero `id` in `wrangler.toml`. Do not copy another product's namespace id.
+1. The checked-in KV namespace ID is the live `AZSCARCITY_DOWNLOADS` namespace `89cc569b66254fc8af7bf4dffeba7aa5`. A fork that self-hosts should create its own KV namespace. Do not copy another product's namespace id.
 2. Confirm the account workers.dev subdomain is `vibelock`, so the route matches the URL above. `workers_dev` is true. `account_id` is `ac575a9b822bea2bed97d0ab73aed238`.
 3. The optional `AZIEL_RUNTIME` service binding names the existing `aziel-runtime` Worker. If that binding is removed, `/v1/fraggate/*` and `/v1/mesh/*` still proxy with `fetch` to `AZIEL_RUNTIME_ORIGIN`. Do not create a second runtime.
 4. Do not deploy from this repository's tests. An operator deploy is a separate step. This source does not create Cloudflare resources.

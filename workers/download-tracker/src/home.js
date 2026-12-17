@@ -311,7 +311,7 @@ export function renderHome(stats) {
       </section>
       <section class="section" id="azscarcity-honesty" aria-labelledby="honesty-heading">
         <h2 id="honesty-heading">Honesty <span class="hashtag" data-part="azscarcity-honesty">#azscarcity-honesty</span></h2>
-        <p>Starter, version ${VERSION}. Corpus owns source catalogs. Trades Runtime owns trade workflows. This Worker counts a download and serves <code>${escapeHtml(DEFAULT_ASSET)}</code> with HTTP 200. It does not run the screen. This page does not claim the tracker is deployed. Counts show up on this Worker only after an operator deploys it and replaces the placeholder KV id.</p>
+        <p>Starter, version ${VERSION}. Corpus owns source catalogs. Trades Runtime owns trade workflows. This Worker counts a download and serves <code>${escapeHtml(DEFAULT_ASSET)}</code> with HTTP 200. It does not run the screen. This page does not claim the tracker is deployed. Counts show up on this Worker only after an operator deploys it. The checked-in KV namespace ID is live. A fork that self-hosts should create its own KV namespace.</p>
       </section>
       <section class="section" aria-labelledby="count-heading">
         <h2 id="count-heading">Counted downloads</h2>
